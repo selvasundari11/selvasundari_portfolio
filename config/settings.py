@@ -12,9 +12,9 @@ SECRET_KEY = os.environ.get(
 DEBUG = os.environ.get("DJANGO_DEBUG", "1") == "1"
 # ALLOWED_HOSTS = os.environ.get("DJANGO_ALLOWED_HOSTS", "127.0.0.1,localhost").split(",")
 ALLOWED_HOSTS = [
-    'selvasundari-portfolio.vercel.app',
     'localhost',
     '127.0.0.1',
+    '.vercel.app',
 ]
 # --- Applications ---------------------------------------------------------
 INSTALLED_APPS = [
