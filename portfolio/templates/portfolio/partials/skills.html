@@ -1,0 +1,15 @@
+<section class="section section-alt" id="skills">
+  <div class="container">
+    <h2>Skills</h2>
+    <div class="skill-grid">
+      {% for group in skill_groups %}
+        <div class="skill-group">
+          <h3>{{ group.name }}</h3>
+          <ul class="chips">
+            {% for skill in group.skill_list %}<li>{{ skill }}</li>{% endfor %}
+          </ul>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

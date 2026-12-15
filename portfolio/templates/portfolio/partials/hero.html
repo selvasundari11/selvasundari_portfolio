@@ -1,0 +1,33 @@
+{% load static %}
+<section class="hero" id="top">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <p class="status"><span class="status-dot" aria-hidden="true"></span>Open to full-time roles in Kuwait</p>
+      <h1>I build web applications with Django and React, from database to browser.</h1>
+      <p class="lead">
+        I'm Selvasundari, a Python full-stack developer with a BE in Electronics and
+        Communication Engineering and four years of experience as a software developer.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="{% static 'portfolio/cv/Selvasundari_CV.pdf' %}" download>Download CV</a>
+        <a class="btn btn-ghost" href="#projects">View projects</a>
+        <a class="btn btn-ghost" href="https://github.com/selvasundari11" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="photo-arch">
+        <img src="{% static 'portfolio/img/selvasundari.jpg' %}"
+             alt="Portrait of S. Selvasundari in a black blazer" width="900" height="1350">
+      </div>
+      <div class="code-card" aria-hidden="true">
+<pre><code><span class="c-kw">class</span> <span class="c-cls">Developer</span>:
+    name  = <span class="c-str">"S. Selvasundari"</span>
+    role  = <span class="c-str">"Python Full-Stack"</span>
+    stack = [<span class="c-str">"Django"</span>, <span class="c-str">"React"</span>,
+             <span class="c-str">"MySQL"</span>]
+    based = <span class="c-str">"Kuwait"</span></code></pre>
+      </div>
+    </div>
+  </div>
+</section>

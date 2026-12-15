@@ -1,0 +1,45 @@
+<section class="section section-dark" id="contact">
+  <div class="container two-col">
+    <div>
+      <h2>Let's talk</h2>
+      <p class="lead-light">
+        I'm available for full-time developer roles. Send a message, or reach me directly.
+      </p>
+      <ul class="contact-list">
+        <li><span>Email</span><a href="mailto:selvampt8@gmail.com">selvampt8@gmail.com</a></li>
+        <li><span>Phone (Kuwait)</span><a href="tel:+96567624867">+965 6762 4867</a></li>
+        <li><span>WhatsApp</span><a href="https://wa.me/919095337217" target="_blank" rel="noopener">+91 90953 37217</a></li>
+        <li><span>GitHub</span><a href="https://github.com/selvasundari11" target="_blank" rel="noopener noreferrer">github.com/selvasundari11</a></li>
+        <li><span>Location</span>Abbasiya, Kuwait</li>
+      </ul>
+    </div>
+
+    <div class="contact-panel">
+      {% if messages %}
+        {% for message in messages %}
+          <p class="alert" role="status">{{ message }}</p>
+        {% endfor %}
+      {% endif %}
+      <form method="post" action="#contact" novalidate>
+        {% csrf_token %}
+        <div class="field">
+          <label for="{{ form.name.id_for_label }}">Name</label>
+          {{ form.name }}
+          {% for error in form.name.errors %}<p class="field-error">{{ error }}</p>{% endfor %}
+        </div>
+        <div class="field">
+          <label for="{{ form.email.id_for_label }}">Email</label>
+          {{ form.email }}
+          {% for error in form.email.errors %}<p class="field-error">{{ error }}</p>{% endfor %}
+        </div>
+        <div class="field">
+          <label for="{{ form.message.id_for_label }}">Message</label>
+          {{ form.message }}
+          {% for error in form.message.errors %}<p class="field-error">{{ error }}</p>{% endfor %}
+        </div>
+        <div class="hp" aria-hidden="true">{{ form.website }}</div>
+        <button class="btn btn-primary" type="submit">Send message</button>
+      </form>
+    </div>
+  </div>
+</section>
