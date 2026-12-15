@@ -10,8 +10,12 @@ SECRET_KEY = os.environ.get(
     "DJANGO_SECRET_KEY", "dev-only-secret-key-change-before-going-live"
 )
 DEBUG = os.environ.get("DJANGO_DEBUG", "1") == "1"
-ALLOWED_HOSTS = os.environ.get("DJANGO_ALLOWED_HOSTS", "127.0.0.1,localhost").split(",")
-
+# ALLOWED_HOSTS = os.environ.get("DJANGO_ALLOWED_HOSTS", "127.0.0.1,localhost").split(",")
+ALLOWED_HOSTS = [
+    'selvasundari-portfolio.vercel.app',
+    'localhost',
+    '127.0.0.1',
+]
 # --- Applications ---------------------------------------------------------
 INSTALLED_APPS = [
     "django.contrib.admin",
