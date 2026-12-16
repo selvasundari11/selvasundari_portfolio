@@ -13,12 +13,31 @@
           <ul class="chips chips-small">
             {% for tech in project.stack_list %}<li>{{ tech }}</li>{% endfor %}
           </ul>
-         {% if project.github_url or project.live_url %}
-  <p class="project-links">
-    {% if project.live_url %}<a class="link-btn link-btn-live" href="{{ project.live_url }}" target="_blank" rel="noopener noreferrer">View live site</a>{% endif %}
-    {% if project.github_url %}<a class="link-btn" href="{{ project.github_url }}" target="_blank" rel="noopener noreferrer">GitHub</a>{% endif %}
-  </p>
+        
+{% if project.github_url or project.live_url %}
+    <p class="project-links">
+
+        {% if project.live_url and project.title != "Job Portal Website" %}
+            <a class="link-btn link-btn-live"
+               href="{{ project.live_url }}"
+               target="_blank"
+               rel="noopener noreferrer">
+                View live site
+            </a>
+        {% endif %}
+
+        {% if project.github_url %}
+            <a class="link-btn"
+               href="{{ project.github_url }}"
+               target="_blank"
+               rel="noopener noreferrer">
+                GitHub
+            </a>
+        {% endif %}
+
+    </p>
 {% endif %}
+
         </article>
       {% endfor %}
     </div>
